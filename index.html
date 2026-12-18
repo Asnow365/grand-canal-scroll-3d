@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一水通京 · 京杭大运河全图</title>
+<link rel="icon" href="data:,">
+<style>
+:root{--red:#943823;--ink:#30261c;--border:#bda98b;--paper:#f5ecda;--song:"Songti SC","STSong","Noto Serif CJK SC",serif}
+*{box-sizing:border-box}body{color:var(--ink);background:var(--paper);margin:0;font-family:var(--song)}
+main{max-width:1490px;width:91%;margin:0 auto;padding-top:28px}
+header,nav,.lead,.pair,.foot{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--border);padding-bottom:17px;font:600 14px var(--song);letter-spacing:.17em}
+header>b{font-weight:500;color:#6d543b;letter-spacing:.12em}
+.seal{display:inline-block;background:var(--red);color:var(--paper);border:3px double var(--paper);outline:1px solid var(--red);padding:3px 5px 3px 7px;margin-right:15px;transform:rotate(-2deg);font:700 16px var(--song)}
+h1,h2,p,figure{margin:0}h1{font-size:clamp(38px,4.6vw,73px);letter-spacing:.14em;line-height:1.28;font-weight:800}
+.lead{margin:26px 0 23px}nav{gap:8px;justify-content:flex-start}
+button,a{border:0;cursor:pointer;text-decoration:none;font:600 15px var(--song);color:inherit;padding:0;background:none}
+nav>*,.link{display:inline-flex;border:1px solid var(--border);padding:11px 18px;align-items:center;justify-content:center;gap:6px;transition:background .2s,color .2s}
+.active,nav>*:hover,.link:hover{background:var(--red);border-color:var(--red);color:#fff3dc}
+.active:hover{background:#702414}
+#stage{background:#483a2d;position:relative;aspect-ratio:16/7}
+img,video{display:block;width:100%}#stage video{height:100%}
+#frame{position:absolute;inset:0;display:grid;place-items:center;width:100%;background:linear-gradient(transparent 56%,#170e0699)}
+.play{display:grid;place-items:center;border-radius:50%;height:clamp(56px,6vw,94px);aspect-ratio:1;border:1px solid #fffbeece;color:#fff5e2;background:#33200f91;backdrop-filter:blur(4px);font:23px Arial;padding-left:5px;transition:transform .3s}
+#frame:hover .play{transform:scale(1.11)}
+.label{position:absolute;bottom:5.6%;left:2.7%;color:#fff3db;font-size:clamp(22px,2.35vw,36px);letter-spacing:.22em;text-shadow:0 1px 10px #30261c88}
+small,.meta{font:500 14px var(--song);letter-spacing:.06em;color:#745e46}.meta{display:inline-block;letter-spacing:.14em}
+.pair{padding:19px 0 28px;border-bottom:1px solid var(--border)}
+.pair .link{padding:9px 15px;font-size:14px}
+h2{font-size:clamp(25px,2.5vw,34px);letter-spacing:.16em}
+p{line-height:1.95;font-size:17px}section{margin:40px 0}section p{margin:16px 0 24px;max-width:880px}
+#roll{overflow:auto;direction:rtl;background:#f4d5a4}#pan{width:100%;cursor:zoom-in}
+#roll.full #pan{width:max-content;cursor:zoom-out}#roll.full img{height:min(74vh,880px);width:auto}
+.foot,figcaption{font:600 17px var(--song);margin:15px 0 25px}
+figcaption{display:flex;align-items:center;gap:18px}
+figcaption i{color:var(--red);font-style:normal}
+#photos img{aspect-ratio:16/7;object-fit:cover}
+footer{margin:44px 0;color:#76604a;font-size:14px;line-height:2;border-top:1px solid var(--border);padding-top:20px}
+dialog{padding:0;border:0;max-height:none;max-width:none;width:100%;height:100dvh;background:#372c21}iframe{width:100%;height:100%;display:block;border:none}
+#close{position:absolute;left:15px;top:31%;padding:12px;background:#281e12cd;color:#fff6e0;writing-mode:vertical-rl;letter-spacing:.1em}
+#msg{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);text-align:center;min-width:min(300px,92vw);padding:15px 19px;background:#372c21ef;color:white;box-shadow:0 4px 25px #221a1230}
+[hidden]{display:none!important}
+@media(max-width:700px){main{width:92%;padding-top:18px}header{font-size:12px;letter-spacing:.07em}header>b{font-size:11px}.seal{font-size:13px;margin-right:7px}h1{font-size:36px}.lead{margin:19px 0 15px}
+nav{gap:5px}nav>*,.link,.pair .link{font-size:13px;padding:9px 10px}
+.label{font-size:16px;bottom:8%;left:5%}.play{height:46px;font-size:17px}
+small,.meta{font-size:12px}section{margin:24px 0}p{font-size:15px}section p{margin:10px 0 15px}
+.pair{padding:13px 0 18px;gap:10px}figcaption,.foot{font-size:15px;gap:10px;margin:10px 0 24px}}
+#map img{margin-top:1.25rem}
+#roll{overscroll-behavior-inline:contain}
+#pan{display:block}
+#roll.full #pan img{height:clamp(370px,67vh,920px);max-width:none}
+button:focus-visible,a:focus-visible{outline:2px solid #a64d32;outline-offset:2px}
+#stage video{object-fit:cover}
+.foot small{line-height:1.7}
+
+#map{display:grid;grid-template-columns:minmax(230px,33%) 1fr;gap:6%;align-items:center;border-top:1px solid var(--border);padding-top:24px}
+#map img{margin:0}
+#map p{max-width:36em}
+#map ol{padding:0;margin:25px 0 0;list-style:none}
+#map li a{display:flex;gap:18px;padding:16px 3px;border-top:1px solid var(--border);font-size:17px;align-items:baseline}
+#map li a:hover{color:var(--red)}
+#map li time{color:var(--red);font:14px Georgia,serif}
+#map li a span{margin-left:auto}
+#photos figcaption i{white-space:nowrap}
+#photos figcaption a{display:flex;gap:18px;align-items:baseline;flex-wrap:wrap}
+#photos figcaption a:hover{color:var(--red)}
+#roll:not(.full) #pan img{height:clamp(110px,13vw,195px);object-fit:cover;object-position:82% 50%}
+@media(max-width:700px){#map{display:flex;flex-direction:column-reverse;gap:18px;align-items:stretch}#map img{width:min(100%,400px);margin:auto}#map li a{font-size:15px;padding:12px 2px}#photos figcaption a{gap:5px}h1{font-size:clamp(25px,9vw,36px);letter-spacing:.07em}#map ol{margin-top:15px}}
+</style></head>
+<body><main>
+<header><div><span class="seal">卷八</span>中国古画三维长卷</div><b>杭州　／　北京</b></header>
+<div class="lead"><h1>京杭大运河全图</h1><nav><a class="active" href="Canal.html">入画游览　↗</a><a href="Canal.glb" download>三维模型 GLB</a><a href="https://github.com/Asnow365/grand-canal-scroll-3d/archive/refs/heads/main.zip">完整工程 ZIP ↓</a></nav></div>
+<div id="stage"><video playsinline preload="none" poster="media/First.jpg" src="Canal.mp4"></video><button id="frame" aria-label="播放一水通京"><span class="play">▶</span><span class="label">一水通京</span></button></div>
+<div class="pair"><span class="meta">漕舟北上　／　40 秒　·　立体声</span><a class="link" download href="Canal.mp4">原画质 MP4　↓</a></div>
+<section><h2>从右手边的杭州出发</h2>
+<p>乌篷船从桥洞里钻出来，运粮的大船还在等风。顺河往左，江南的石桥渐渐让位给渡口和船闸。过了临清的仓墙，再经天津折向西北，就能看见通州的燃灯塔。</p>
+<div id="roll"><button id="pan" aria-label="放大或缩小运河长卷" aria-expanded="false"><img alt="河湖局部，点开全卷后右起杭州，左至北京" src="media/Scroll.jpg"></button></div>
+<div class="foot"><small>点开全卷，用滚轮或手指横移　·　57,600 × 1,920</small><nav><a href="Canal-Scroll.jpg">全卷原图</a><a href="media/Wharf.jpg">拱宸桥近卷</a></nav></div>
+</section>
+<section id="photos"><div class="foot"><h2>沿岸五景</h2><button class="link" id="wake">播放五幅动图</button></div>
+<figure><img id="Gongchen" src="media/Gongchen.jpg" loading="lazy" alt="杭州 · 拱宸桥，桥上行人，桥下乌篷"><figcaption><i>壹</i><a href="Canal.html#t=12">杭州 · 拱宸桥 ↗<small>桥上行人，桥下乌篷</small></a></figcaption></figure>
+<figure><img id="Market" src="media/Market.jpg" loading="lazy" alt="苏州 · 虎丘，沿着一排粉墙，看塔影从檐后升起"><figcaption><i>贰</i><a href="Canal.html#t=46">苏州 · 虎丘 ↗<small>沿着一排粉墙，看塔影从檐后升起</small></a></figcaption></figure>
+<figure><img id="Yangzhou" src="media/Yangzhou.jpg" loading="lazy" alt="扬州 · 东关古渡，一江横渡，城楼下泊满了船"><figcaption><i>叁</i><a href="Canal.html#t=90">扬州 · 东关古渡 ↗<small>一江横渡，城楼下泊满了船</small></a></figcaption></figure>
+<figure><img id="Lock" src="media/Lock.jpg" loading="lazy" alt="淮安 · 清江浦，水面在两道闸墙间收窄"><figcaption><i>肆</i><a href="Canal.html#t=119">淮安 · 清江浦 ↗<small>水面在两道闸墙间收窄</small></a></figcaption></figure>
+<figure><img id="Moon" src="media/Moon.jpg" loading="lazy" alt="通州 · 燃灯塔，夜航至此，月光沿着水纹铺开"><figcaption><i>伍</i><a href="Canal.html#t=290&amp;night">通州 · 燃灯塔 ↗<small>夜航至此，月光沿着水纹铺开</small></a></figcaption></figure>
+
+</section><section id="map"><a href="Canal-Atlas.jpg"><img src="media/Atlas.jpg" alt="北在上方的运河全境俯视图，点击展开" loading="lazy"></a>
+<div><h2>循河辨方位</h2><p>横卷随河道转折，这张俯视图把北方放回上方。点图看全境，或从下方任选一处登船。进入画面后按空格启程，按 M 从对岸回望。</p>
+<ol>
+<li><a href="Canal.html#t=0"><time>00′00″</time>杭州 · 钱塘江畔<span>↗</span></a></li>
+<li><a href="Canal.html#t=81"><time>01′21″</time>镇江 · 横渡长江<span>↗</span></a></li>
+<li><a href="Canal.html#t=159"><time>02′39″</time>鲁南 · 微山湖<span>↗</span></a></li>
+<li><a href="Canal.html#t=176"><time>02′56″</time>南旺 · 分水闸<span>↗</span></a></li>
+<li><a href="Canal.html#t=210"><time>03′30″</time>临清 · 漕粮仓廒<span>↗</span></a></li>
+<li><a href="Canal.html#t=268"><time>04′28″</time>天津 · 南北运河<span>↗</span></a></li>
+<li><a href="Canal.html#t=295&amp;night"><time>04′55″</time>北京 · 通惠河<span>↗</span></a></li>
+</ol></div></section>
+<footer>取意国家测绘档案资料馆藏清代《京杭运河全图》。参照现代公开高程与卫星水面数据，古河道、聚落和比例为艺术推演。<br><a href="https://github.com/Asnow365/grand-canal-scroll-3d">工程与资料 ↗</a>　·　<a href="https://www.csgpc.org/detail/23394.html">古图著录 ↗</a></footer></main>
+<script>
+const $=s=>document.querySelector(s),v=$('video');
+function movie(){
+  $('#frame').hidden=true;v.controls=true;
+  v.play().catch(()=>{if(v.paused&&v.currentTime===0)$('#frame').hidden=false});
+}
+$('#frame').onclick=movie;
+$('#pan').onclick=()=>{
+ const roll=$('#roll'),large=roll.classList.toggle('full');
+ $('#pan').setAttribute('aria-expanded',String(large));
+ $('#pan img').src=large?'Canal-Scroll.jpg':'media/Scroll.jpg';
+ roll.scrollLeft=0;
+};
+$('#roll').addEventListener('wheel',e=>{
+ const r=$('#roll');if(!r.classList.contains('full')||Math.abs(e.deltaX)>Math.abs(e.deltaY))return;
+ const v=r.scrollLeft;r.scrollLeft-=e.deltaY;if(r.scrollLeft!==v)e.preventDefault();
+},{passive:false});
+let moving=false;
+$('#wake').onclick=()=>{
+ moving=!moving;
+ for(const f of document.querySelectorAll('#photos img'))f.src='media/'+f.id+(moving?'.webp':'.jpg');
+ $('#wake').textContent=moving?'返回静帧':'播放五幅动图';
+};
+if(new URLSearchParams(location.search).get('view')==='movie')movie();
+</script></body></html>
